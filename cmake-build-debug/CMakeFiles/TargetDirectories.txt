@@ -1,0 +1,3 @@
+C:/Users/luist/CLionProjects/ELECTRICAL_CALC2/cmake-build-debug/CMakeFiles/ELECTRICAL_CALC2.dir
+C:/Users/luist/CLionProjects/ELECTRICAL_CALC2/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/luist/CLionProjects/ELECTRICAL_CALC2/cmake-build-debug/CMakeFiles/rebuild_cache.dir
